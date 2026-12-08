@@ -1,0 +1,8 @@
+model,size,setting,acc_spatial,acc_timely,mean_latency_s,h_gate
+Human reference,-,-,100.0,99.0,2.35,66.2
+ScaleCUA,7B,default,21.3,13.9,0.89,30.5
+ScaleCUA,7B,thinking,24.2,18.7,3.28,22.8
+Holo2,8B,default,28.5,20.9,1.37,35.8
+Holo2,8B,thinking,26.8,16.2,13.86,20.3
+Qwen3.5,9B,default,28.6,21.7,0.74,36.4
+Qwen3.5,9B,thinking,34.5,20.2,53.90,11.4

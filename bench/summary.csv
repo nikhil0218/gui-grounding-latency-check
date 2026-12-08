@@ -1,0 +1,3 @@
+mode,tasks,accuracy,mean_seconds,median_seconds,mean_new_tokens,parse_rate,time_ratio_vs_default
+default,48,0.792,2.101,1.776,17.458,0.917,1.0
+reasoning,48,0.375,10.344,10.26,155.271,0.896,4.9
